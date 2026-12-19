@@ -1,0 +1,15 @@
+.data
+.env*
+!.env.example
+.git
+.next
+.cloudflare-dist
+.wrangler
+.vercel
+.dev.vars*
+node_modules
+test-results
+playwright-report
+*.tsbuildinfo
+Fluxograma-Conecta-Reservas.png
+Fluxograma-Conecta-Reservas.mmd

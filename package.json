@@ -1,0 +1,43 @@
+{
+  "name": "conecta-reservas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --webpack --hostname 127.0.0.1 --port 3100",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --import tsx tests/*.test.ts",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "seed:demo": "tsx scripts/seed.ts",
+    "notifications:process": "tsx scripts/notifications.ts",
+    "build:cloudflare": "node scripts/build-cloudflare.mjs",
+    "deploy:cloudflare": "npm run build:cloudflare && wrangler deploy"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@neondatabase/serverless": "^1.2.2",
+    "@types/qrcode": "1.5.6",
+    "lucide-react": "1.31.0",
+    "next": "16.5.3",
+    "otpauth": "9.4.1",
+    "pg": "8.16.3",
+    "qrcode": "1.5.4",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@types/node": "^24",
+    "@types/pg": "^8",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5",
+    "wrangler": "^4.176.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "conecta-reservas-teste",
+  "main": ".cloudflare-dist/worker.mjs",
+  "compatibility_date": "2026-12-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".cloudflare-dist/public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "images": {"binding":"IMAGES"},
+  "vars": {
+    "APP_ORIGIN":"https://conecta-reservas.pages.dev",
+    "APP_CLOUDFLARE":"1",
+    "APP_DEMO_MFA_SUPER_ADMIN_ONLY":"1",
+    "NODE_ENV":"production"
+  },
+  "observability": {"enabled":true}
+}

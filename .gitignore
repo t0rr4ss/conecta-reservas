@@ -1,0 +1,17 @@
+/node_modules/
+/.next/
+/out/
+/.data/
+/.env*
+!/.env.example
+*.tsbuildinfo
+test-results/
+playwright-report/
+*.log
+
+.vercel
+.cloudflare-dist/
+.wrangler/
+.dev.vars*
+/Fluxograma-Conecta-Reservas.mmd
+/Fluxograma-Conecta-Reservas.png
